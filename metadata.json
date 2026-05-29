@@ -1,0 +1,6 @@
+{
+  "name": "PujaSansar",
+  "description": "An elegant, premium, and spiritual e-commerce platform for authentic Hindu ritual items, complete puja packages, and trusted priest bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
